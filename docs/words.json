@@ -1,5 +1,5 @@
 {
-  "count": 167,
+  "count": 176,
   "words": [
     {
       "id": "celerity",
@@ -205,7 +205,8 @@
       "related": [
         "bombinate — another Latin verb built from the sound it names",
         "obganiate — from *gannire*, a dog's yelp; imitative in the same way",
-        "gelastic — the Greek adjective for laughter itself"
+        "gelastic — the Greek adjective for laughter itself",
+        "yaffle — the green woodpecker's name, imitative of its laughing call"
       ],
       "tags": [
         "latin-origin",
@@ -1262,7 +1263,8 @@
         "salmagundi — the same heap of unlike things, arranged and served",
         "anomie — disorder in a society's rules rather than in a scene",
         "nodus — confusion by knot rather than by mass",
-        "volute — a distant cousin through the Indo-European root for rolling, by way of Latin *volvere*"
+        "volute — a distant cousin through the Indo-European root for rolling, by way of Latin *volvere*",
+        "williwaw — turmoil as a sudden gust rather than a churning mass"
       ],
       "tags": [
         "germanic-origin",
@@ -1518,7 +1520,8 @@
         "cachinnate — another Latin verb built from the sound it names",
         "bombinate — the third of the imitative Latin verbs in this folder",
         "cavil — the other way to make a conversation unbearable: objection rather than repetition",
-        "breviloquent — its exact opposite virtue: using few words"
+        "breviloquent — its exact opposite virtue: using few words",
+        "prolixity — the other way to talk too much: running on rather than repeating"
       ],
       "tags": [
         "latin-origin",
@@ -1671,7 +1674,8 @@
       "memoryHook": "French *froid* = cold, as in *frigid* → **froideur** = the drop in temperature when two people are being perfectly civil to each other.",
       "related": [
         "eclat — another French noun taken into English untranslated, and its social opposite: dazzle rather than chill",
-        "avuncular — the warm manner froideur is the absence of"
+        "avuncular — the warm manner froideur is the absence of",
+        "persiflage — another French social-temperature noun: playful mockery where froideur is chill"
       ],
       "tags": [
         "french-origin",
@@ -2586,7 +2590,8 @@
       "memoryHook": "*Brevis* (short) + *loqui* (speak) → **breviloquent** = short-spoken. A twelve-letter word that recommends the opposite of itself.",
       "related": [
         "obganiate — its exact opposite vice: saying the same thing until everyone suffers",
-        "apothegm — what breviloquence produces at its best"
+        "apothegm — what breviloquence produces at its best",
+        "prolixity — the direct opposite vice: words that keep pouring out"
       ],
       "tags": [
         "latin-origin",
@@ -3453,7 +3458,8 @@
       "memoryHook": "*Sonus* (sound) + *ferre* (to carry) → **soniferous** = sound-carrying. Swap *sonus* for *sopor* (sleep) and you get its neighbor, *soporiferous*.",
       "related": [
         "soporiferous — same Latin *-fer* (bearing) construction: one carries sound, the other sleep",
-        "bombinate — the kind of sound a soniferous thing might carry"
+        "bombinate — the kind of sound a soniferous thing might carry",
+        "grandisonant — the same Latin *sonare*: grand-sounding rather than sound-bearing"
       ],
       "tags": [
         "latin-origin",
@@ -3572,7 +3578,8 @@
       "memoryHook": "*Kata-* (down) + *bainein* (to go) → **katabasis** = a going down. *Anabasis* is the march up; **katabasis** is the way back down — or all the way down, to Hades.",
       "related": [
         "psychagogic — in its literal sense, escorting the souls of the dead below; a katabasis is the living making the same trip",
-        "odyssean — the long voyage in which Odysseus's own katabasis is one stop"
+        "odyssean — the long voyage in which Odysseus's own katabasis is one stop",
+        "williwaw — a katabatic wind: cold air making its own descent to the sea"
       ],
       "tags": [
         "greek-origin",
@@ -4061,7 +4068,8 @@
       "memoryHook": "*Vorare* (to devour) → **voracity** = the urge to devour. Every *-vore* has some.",
       "related": [
         "surfeit — where voracity ends up",
-        "veracious — one vowel away: *verus* (true) rather than *vorare* (devour)"
+        "veracious — one vowel away: *verus* (true) rather than *vorare* (devour)",
+        "yaffle — the noisy, greedy eating that voracity produces"
       ],
       "tags": [
         "french-origin",
@@ -4929,7 +4937,7 @@
       ],
       "memoryHook": "Latin *desiderare* → *desire*: a **desideratum** is the thing on the desire list, and *desiderata* is the whole list.",
       "related": [
-        "(none in folder)"
+        "velleity — the faintest kind of wanting, where a desideratum is the thing truly needed"
       ],
       "tags": [
         "latin-origin",
@@ -5182,6 +5190,276 @@
         "behavior"
       ],
       "added": "2026-11-16"
+    },
+    {
+      "id": "dunnage",
+      "word": "dunnage",
+      "title": "Dunnage",
+      "partOfSpeech": "noun",
+      "pronunciation": "(DUN-ij)",
+      "definition": "Loose material used to support and protect cargo in a ship's hold or a container; baggage.",
+      "etymology": "Of unknown origin. First documented use: 15th century, in the cargo sense. The shipping trade still uses it for the lumber, airbags, and packing that keep a load from shifting; the \"baggage\" sense is a later extension, a sailor's word for his own gear.",
+      "example": "He wedged the camping chairs between the coolers as **dunnage** so nothing would slide around on the drive to the lake.",
+      "synonyms": [
+        "packing",
+        "padding",
+        "ballast",
+        "luggage"
+      ],
+      "antonyms": [
+        "(none natural)"
+      ],
+      "memoryHook": "**Dunnage** is the *done* thing before a ship sails: pack the gaps so the cargo can't move.",
+      "related": [
+        "(none in folder)"
+      ],
+      "tags": [
+        "unknown-origin",
+        "material"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "grandisonant",
+      "word": "grandisonant",
+      "title": "Grandisonant",
+      "partOfSpeech": "adjective",
+      "pronunciation": "(gran-DIS-uh-nuhnt)",
+      "definition": "Archaic. Giving the impression of grandeur; stately or pompous in sound.",
+      "etymology": "From Late Latin **grandisonus** (grand-sounding), from *grandis* (great) + *sonare* (to sound), with the English *-ant* added; *grandisonous* is the variant taken straight from the Latin. Don't confuse it with *Grandisonian*, which comes from Sir Charles Grandison, the model gentleman of Samuel Richardson's 1753 novel, and means courteous rather than loud.",
+      "example": "The committee gave its quarterly report a **grandisonant** title that the four pages inside could not live up to.",
+      "synonyms": [
+        "grandiloquent",
+        "sonorous",
+        "stately",
+        "bombastic"
+      ],
+      "antonyms": [
+        "plain",
+        "understated",
+        "modest"
+      ],
+      "memoryHook": "*Grandis* (great) + *sonare* (to sound) → **grandisonant** = sounds grand, whether or not it is.",
+      "related": [
+        "soniferous — built on the same Latin *sonare*: sound-bearing rather than grand-sounding"
+      ],
+      "tags": [
+        "latin-origin",
+        "sound"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "inspissate",
+      "word": "inspissate",
+      "title": "Inspissate",
+      "partOfSpeech": "verb / adjective",
+      "pronunciation": "(in-SPIS-ayt)",
+      "definition": "To make thick or thicker, as by evaporation; thickened.",
+      "etymology": "From Late Latin **inspissatus**, past participle of *inspissare* (to thicken), from *in-* + *spissus* (thick, dense, slow). First documented use: 1626. The word survives mostly in medicine, where *inspissated* secretions, bile, or mucus have thickened enough to cause a blockage.",
+      "example": "Left on the stove too long, the gravy **inspissated** into something closer to mortar than sauce.",
+      "synonyms": [
+        "thicken",
+        "congeal",
+        "condense",
+        "coagulate"
+      ],
+      "antonyms": [
+        "thin",
+        "dilute",
+        "liquefy"
+      ],
+      "memoryHook": "*In-* + *spissus* (thick) → to **inspissate** is to put the thick *in*: what the cook does to a reduction, and what dehydration does to secretions.",
+      "related": [
+        "(none in folder)"
+      ],
+      "tags": [
+        "latin-origin",
+        "action"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "parapraxia",
+      "word": "parapraxia",
+      "title": "Parapraxia",
+      "partOfSpeech": "noun",
+      "pronunciation": "(par-uh-PRAK-see-uh)",
+      "definition": "A faulty act, such as a slip of the tongue or of memory; a blunder or lapse.",
+      "etymology": "New Latin, from Greek **para-** (beside, amiss) + *praxis* (action, doing), the same *praxis* behind *practice*. The variant *parapraxis* is the more common form: James Strachey adopted it, around 1916, to translate Freud's *Fehlleistung* (\"faulty performance\") after A. A. Brill's 1914 translation had rendered it plainly as \"faulty action.\" In other words, this is the technical name for a Freudian slip.",
+      "example": "Calling his new boss by his old boss's name was a **parapraxia** he would be explaining for weeks.",
+      "synonyms": [
+        "slip",
+        "lapse",
+        "blunder",
+        "Freudian slip"
+      ],
+      "antonyms": [
+        "(none natural)"
+      ],
+      "memoryHook": "*Para-* (amiss) + *praxis* (action) → **parapraxia** = an action that goes slightly beside the mark, the way a slip of the tongue lands just off the intended word.",
+      "related": [
+        "(none in folder)"
+      ],
+      "tags": [
+        "greek-origin",
+        "behavior"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "persiflage",
+      "word": "persiflage",
+      "title": "Persiflage",
+      "partOfSpeech": "noun",
+      "pronunciation": "(PUR-si-flahzh)",
+      "definition": "Light and slightly contemptuous mockery; frivolous bantering talk.",
+      "etymology": "From French **persifler** (to banter), from *per-* (thoroughly) + *siffler* (to whistle, hiss, boo), from Latin *sibilare* (to hiss), the root of *sibilant*. First documented use: 1757. The image underneath is an audience hissing a performer, softened into teasing.",
+      "example": "The dinner never turned into a real argument, just an hour of **persiflage** about who had the worst taste in music.",
+      "synonyms": [
+        "banter",
+        "raillery",
+        "badinage",
+        "teasing"
+      ],
+      "antonyms": [
+        "earnestness",
+        "solemnity",
+        "gravity"
+      ],
+      "memoryHook": "*Per-* (thoroughly) + *siffler* (to hiss) → **persiflage** is a thorough hissing, done with a smile instead of a boo.",
+      "related": [
+        "froideur — another French noun for the temperature of a social exchange: chill, where persiflage is playful heat"
+      ],
+      "tags": [
+        "french-origin",
+        "behavior"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "prolixity",
+      "word": "prolixity",
+      "title": "Prolixity",
+      "partOfSpeech": "noun",
+      "pronunciation": "(pro-LIK-suh-tee)",
+      "definition": "Long-windedness or wordiness; undue length in speech or writing.",
+      "etymology": "From Middle French **prolixité**, from Latin *prolixitas*, from *prolixus* (extended, poured out), from *pro-* (forth) + *liquere* (to flow). First documented use: 1380s. The same *liquere* gives *liquid* and *liquor*: prolix prose is writing that pours out and keeps going.",
+      "example": "The contract's **prolixity** was its own defense: nobody could read all forty pages to find the clause that mattered.",
+      "synonyms": [
+        "verbosity",
+        "wordiness",
+        "long-windedness",
+        "verbiage"
+      ],
+      "antonyms": [
+        "brevity",
+        "concision",
+        "terseness",
+        "pithiness"
+      ],
+      "memoryHook": "*Pro-* (forth) + *liquere* (to flow) → **prolixity** is words that keep flowing forth, like *liquid* from a jug nobody stops pouring.",
+      "related": [
+        "breviloquent — the direct opposite: the virtue of using few words",
+        "obganiate — a different way to talk too much: repeating rather than running on"
+      ],
+      "tags": [
+        "latin-origin",
+        "writing"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "velleity",
+      "word": "velleity",
+      "title": "Velleity",
+      "partOfSpeech": "noun",
+      "pronunciation": "(veh-LEE-uh-tee)",
+      "definition": "The lowest degree of volition; a slight wish or inclination.",
+      "etymology": "From Medieval Latin **velleitas**, from Latin *velle* (to wish, to will) + *-itas* (-ity). First documented use: 1618. *Velle* is the same verb behind *volition*, *voluntary*, and *benevolent* (literally \"wishing well\"); a velleity is volition at its faintest, a wish that never gets as far as acting.",
+      "example": "Every January brings a **velleity** to learn the cello, which dies quietly before the rental shop opens.",
+      "synonyms": [
+        "whim",
+        "inclination",
+        "notion",
+        "half-wish"
+      ],
+      "antonyms": [
+        "resolve",
+        "determination",
+        "intention"
+      ],
+      "memoryHook": "*Velle* (to want) → a **velleity** is wanting at its weakest: *volition* with the volume turned almost to zero.",
+      "related": [
+        "desideratum — the other end of wanting: the thing truly needed, where a velleity barely wishes"
+      ],
+      "tags": [
+        "latin-origin",
+        "desire"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "williwaw",
+      "word": "williwaw",
+      "title": "Williwaw",
+      "partOfSpeech": "noun",
+      "pronunciation": "(WIL-i-waw)",
+      "definition": "A sudden, violent gust of cold wind off the mountains toward the sea; a commotion or turmoil.",
+      "etymology": "Of unknown origin. First documented use: circa 1842, in the wind sense. Meteorologists call this kind of cold wind pouring downhill under its own weight a *katabatic* wind, from Greek *katabasis*, a going down. The figurative sense, a short burst of uproar, came later.",
+      "example": "One tactless email at 4:55 on a Friday whipped the department into a **williwaw** that blew itself out by Monday.",
+      "synonyms": [
+        "squall",
+        "gust",
+        "tempest",
+        "uproar"
+      ],
+      "antonyms": [
+        "calm",
+        "lull",
+        "stillness"
+      ],
+      "memoryHook": "Say **williwaw** fast and it sounds like the wind itself: a sudden *whirl-a-whoosh* off the mountain that's gone as fast as it came.",
+      "related": [
+        "katabasis — the Greek \"going down\" behind *katabatic*, the meteorologists' name for a williwaw's downhill wind",
+        "welter — the turmoil of sense 2, as a churning mass rather than a single gust"
+      ],
+      "tags": [
+        "unknown-origin",
+        "weather"
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "id": "yaffle",
+      "word": "yaffle",
+      "title": "Yaffle",
+      "partOfSpeech": "verb / noun",
+      "pronunciation": "(YAF-uhl)",
+      "definition": "To eat, especially noisily or greedily; dialectally, the green woodpecker.",
+      "etymology": "Of imitative origin: the word sounds like the eating it describes. First documented use: 1788. The noun is imitative too: English dialect named the green woodpecker the *yaffle* (also *yaffingale*) after its loud, laughing call.",
+      "example": "The boys came in from practice and **yaffled** an entire pan of lasagna before anyone else had found a fork.",
+      "synonyms": [
+        "gobble",
+        "wolf",
+        "scarf",
+        "gorge"
+      ],
+      "antonyms": [
+        "nibble",
+        "pick at",
+        "savor"
+      ],
+      "memoryHook": "Say it out loud: **yaffle** is the sound of someone eating with their mouth open, and of a woodpecker laughing at them from a tree.",
+      "related": [
+        "voracity — the appetite that makes someone yaffle",
+        "cachinnate — the laughter the yaffle bird is named for, in another word built from its own sound"
+      ],
+      "tags": [
+        "english-origin",
+        "behavior"
+      ],
+      "added": "2026-12-07"
     }
   ]
 }
