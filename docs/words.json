@@ -1,5 +1,5 @@
 {
-  "count": 176,
+  "count": 178,
   "words": [
     {
       "id": "celerity",
@@ -5460,6 +5460,66 @@
         "behavior"
       ],
       "added": "2026-12-07"
+    },
+    {
+      "id": "cryptomnesia",
+      "word": "cryptomnesia",
+      "title": "Cryptomnesia",
+      "partOfSpeech": "noun",
+      "pronunciation": "(krip-tuhm-NEE-zhee-uh)",
+      "definition": "Mistaking a resurfacing memory for an original idea.",
+      "etymology": "Coined in French as *cryptomnésie* by the Swiss psychologist Théodore Flournoy (1854-1920), from Greek *kryptos* (hidden) + *mnesis* (memory) + *-ia* (condition). Earliest documented use in English: 1900. The classic cases are innocent ones: the eleven-year-old Helen Keller's story \"The Frost King\" echoed a tale she had no memory of having been read, and in 1976 a judge found George Harrison had subconsciously borrowed the melody of \"He's So Fine\" for \"My Sweet Lord\".",
+      "example": "He pitched the slogan as a flash of genius, but it was pure **cryptomnesia**: the same line had been on a cereal box in his kitchen for a month.",
+      "synonyms": [
+        "unconscious plagiarism",
+        "inadvertent borrowing",
+        "hidden memory"
+      ],
+      "antonyms": [
+        "originality",
+        "invention",
+        "attribution"
+      ],
+      "memoryHook": "A **crypt** for a memory: the idea is buried so deep you forget you buried it, and when it climbs back out you greet it as a newborn.",
+      "related": [
+        "parapraxia — another trick the unconscious plays, a slip rather than a theft",
+        "calque — borrowing done knowingly and in the open, where cryptomnesia borrows without noticing"
+      ],
+      "tags": [
+        "greek-origin",
+        "psychology"
+      ],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "lethologica",
+      "word": "lethologica",
+      "title": "Lethologica",
+      "partOfSpeech": "noun",
+      "pronunciation": "(leth-uh-LAH-jih-kuh)",
+      "definition": "The inability to remember a particular word or name.",
+      "etymology": "Greek, early 20th century. *Lethe* comes from Greek mythology: it is the river in Hades that makes the souls of the dead forget their previous lives. Joined to *logos* (word), it gives a somewhat obscure term for the forgetting of words, the tip-of-the-tongue feeling given a name of its own.",
+      "example": "Halfway through the toast, **lethologica** struck, and the best man stood blinking at a groom whose name he had known for twenty years.",
+      "synonyms": [
+        "tip-of-the-tongue",
+        "word-finding block",
+        "mental blank"
+      ],
+      "antonyms": [
+        "recall",
+        "fluency",
+        "total recall"
+      ],
+      "memoryHook": "One sip from the river **Lethe** and the **logos** (word) is washed away: lethologica is the word for the word you can't think of.",
+      "related": [
+        "katabasis — the descent to the underworld, where the river Lethe flows",
+        "parapraxia — the slip of tongue or memory, a near neighbour of the word that won't come"
+      ],
+      "tags": [
+        "greek-origin",
+        "memory"
+      ],
+      "added": "2026-12-22"
     }
   ]
 }
