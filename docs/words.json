@@ -1,5 +1,5 @@
 {
-  "count": 178,
+  "count": 180,
   "words": [
     {
       "id": "celerity",
@@ -5462,6 +5462,38 @@
       "added": "2026-12-07"
     },
     {
+      "id": "acedia",
+      "word": "acedia",
+      "title": "Acedia",
+      "partOfSpeech": "noun",
+      "pronunciation": "(uh-SEE-dee-uh)",
+      "definition": "Spiritual or mental sloth; apathy.",
+      "etymology": "From Greek *akēdia* (listlessness), from *a-* (without) + *kēdos* (care). First documented use: early 17th century. Early Christian monks used the word for the restless boredom that made prayer and work feel pointless, and it was later folded into the deadly sin of sloth.",
+      "example": "By the third week of February **acedia** had settled over the house, and even the unopened mail seemed to ask too much of him.",
+      "synonyms": [
+        "apathy",
+        "listlessness",
+        "torpor",
+        "sloth"
+      ],
+      "antonyms": [
+        "zeal",
+        "diligence",
+        "enthusiasm"
+      ],
+      "memoryHook": "**Acedia** is *a-* (without) + *kēdos* (care): the state of having no cares, in the worst way, because you can't bring yourself to care.",
+      "related": [
+        "anomie — a neighboring malaise, from a loss of social norms rather than a loss of inner care",
+        "velleity — a wish too weak to lead to action, which is about all acedia can muster",
+        "indefatigable — the opposite temperament, tireless where acedia can't get started"
+      ],
+      "tags": [
+        "greek-origin",
+        "mood"
+      ],
+      "added": "2026-12-22"
+    },
+    {
       "id": "cryptomnesia",
       "word": "cryptomnesia",
       "title": "Cryptomnesia",
@@ -5520,6 +5552,37 @@
         "memory"
       ],
       "added": "2026-12-22"
+    },
+    {
+      "id": "hygge",
+      "word": "hygge",
+      "title": "Hygge",
+      "partOfSpeech": "noun",
+      "pronunciation": "(HOO-guh)",
+      "definition": "A quality of coziness and comfortable conviviality that brings a feeling of contentment or well-being, regarded as a defining characteristic of Danish culture.",
+      "etymology": "From Danish *hygge* (coziness, comfort). First documented use in English: 1960s. The Danish vowel has no exact English match, so the respelling is an approximation; HYOO-guh is also heard.",
+      "example": "The power was out until morning, but with candles on the table, soup on the camp stove, and four people under two blankets, the evening turned into pure **hygge**.",
+      "synonyms": [
+        "coziness",
+        "snugness",
+        "conviviality",
+        "contentment"
+      ],
+      "antonyms": [
+        "discomfort",
+        "bleakness",
+        "austerity"
+      ],
+      "memoryHook": "**Hygge** looks a little like *hug*, and that is the feeling: a room that puts its arms around you.",
+      "related": [
+        "apricity — the warmth of the sun in winter, the outdoor cousin of hygge's candlelit indoors",
+        "gloaming — twilight, the hour when the candles come out and hygge begins"
+      ],
+      "tags": [
+        "danish-origin",
+        "comfort"
+      ],
+      "added": "2026-12-23"
     }
   ]
 }
