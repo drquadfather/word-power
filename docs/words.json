@@ -1,5 +1,5 @@
 {
-  "count": 180,
+  "count": 182,
   "words": [
     {
       "id": "celerity",
@@ -5583,6 +5583,69 @@
         "comfort"
       ],
       "added": "2026-12-23"
+    },
+    {
+      "id": "cwm",
+      "word": "cwm",
+      "title": "Cwm",
+      "partOfSpeech": "noun",
+      "pronunciation": "(KOOM)",
+      "definition": "A cirque: a deep, steep-walled basin high on a mountain, carved mainly by glacial erosion and often holding a small lake.",
+      "etymology": "From Welsh *cwm*, a valley. In English use since the mid-19th century. In Welsh spelling *w* can be a vowel, which is why the word looks as if it has none. English *combe* (or *coomb*), a short valley or hollow, is a close relative.",
+      "example": "By three o'clock the sun had left the **cwm**, and the little lake at the bottom went from blue to slate in the time it took to lace a boot.",
+      "synonyms": [
+        "cirque",
+        "corrie",
+        "basin",
+        "hollow"
+      ],
+      "antonyms": [
+        "peak",
+        "summit",
+        "ridge"
+      ],
+      "memoryHook": "Read the *w* as a double *o* and **cwm** becomes *coom*, which is nearly *room*: a roofless stone room the glacier scooped out of the mountain.",
+      "related": [
+        "williwaw — the cold wind that pours down off the kind of high, icy ground where a cwm is carved",
+        "katabasis — a going down, as the glacier did when it ground out the basin"
+      ],
+      "tags": [
+        "welsh-origin",
+        "landscape"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "id": "appetency",
+      "word": "appetency",
+      "title": "Appetency",
+      "partOfSpeech": "noun",
+      "pronunciation": "(AP-i-tuhn-see)",
+      "definition": "A longing or desire; a natural tendency or affinity.",
+      "etymology": "From Latin *appetentia*, a longing after, from *appetere*, to seek after: *ad-* (toward) + *petere* (to seek). First documented use: early 17th century. *Appetite* comes from the same Latin verb.",
+      "example": "Her **appetency** for old maps began with one water-stained atlas and ended with a second mortgage on the house.",
+      "synonyms": [
+        "craving",
+        "longing",
+        "appetite",
+        "affinity",
+        "propensity"
+      ],
+      "antonyms": [
+        "aversion",
+        "distaste",
+        "indifference"
+      ],
+      "memoryHook": "**Appetency** is *appetite* with a *tendency*: a hunger that keeps leaning you toward the same thing.",
+      "related": [
+        "velleity — the opposite end of the scale of wanting: a wish too faint to act on",
+        "voracity — craving at full strength, greedy where appetency merely longs"
+      ],
+      "tags": [
+        "latin-origin",
+        "desire"
+      ],
+      "added": "2026-12-27"
     }
   ]
 }
